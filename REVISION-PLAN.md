@@ -30,20 +30,20 @@ We will not rush, skip concepts, or mark work complete without verification. If 
 
 ## Session 1 — YAML fundamentals and CI/CD foundations
 
-- [ ] YAML purpose and where it is used in GitHub Actions
-- [ ] Key-value pairs, mappings/objects, lists/sequences, nested structures
-- [ ] Indentation rules; spaces vs tabs
-- [ ] Strings, numbers, booleans, quoting and special characters
-- [ ] Multiline strings: literal block `|` vs folded block `>`
-- [ ] YAML comments and basic document structure
-- [ ] Common YAML syntax and indentation errors
-- [ ] YAML validation and linting with `yamllint`
-- [ ] What is CI/CD and why teams use it
-- [ ] Continuous Integration vs Continuous Delivery vs Continuous Deployment
-- [ ] Typical pipeline stages and pipeline anatomy
-- [ ] Map a simple CI/CD pipeline to a real software project
+- [x] YAML purpose and where it is used in GitHub Actions
+- [x] Key-value pairs, mappings/objects, lists/sequences, nested structures
+- [x] Indentation rules; spaces vs tabs
+- [x] Strings, numbers, booleans, quoting and special characters
+- [x] Multiline strings: literal block `|` vs folded block `>`
+- [x] YAML comments and basic document structure
+- [x] Common YAML syntax and indentation errors
+- [x] YAML validation and linting with `yamllint`
+- [x] What is CI/CD and why teams use it
+- [x] Continuous Integration vs Continuous Delivery vs Continuous Deployment
+- [x] Typical pipeline stages and pipeline anatomy
+- [x] Map a simple CI/CD pipeline to a real software project
 
-**Practical:** Write sample YAML structures, validate them, and document common mistakes.
+**Practical:** Created and validated sample YAML structures, deliberately introduced and fixed syntax/indentation errors, and inspected YAML parsing using PyYAML.
 
 ## Session 2 — GitHub Actions fundamentals and first workflow
 
@@ -386,18 +386,30 @@ This section is especially important when continuing in a new chat. Update it at
 
 | Field | Current value |
 |---|---|
-| Overall status | Not started |
-| Last completed session | None |
-| Last completed topic | None |
-| Current session | Session 1 |
-| Current topic | YAML purpose and where it is used in GitHub Actions |
-| Next topic | YAML key-value pairs, mappings/objects, lists/sequences and nested structures |
+| Overall status | In progress |
+| Last completed session | Session 1 — YAML fundamentals and CI/CD foundations |
+| Last completed topic | CI/CD pipeline stages, security gates, health checks, and SAST vs DAST |
+| Current session | Session 2 — GitHub Actions fundamentals and first workflow |
+| Current topic | What GitHub Actions is and where it fits in CI/CD |
+| Next topic | Workflow, event/trigger, job, step, runner and action |
 | Practice repository | This repository |
-| Last updated | Before Session 1 |
+| Last updated | 2026-12-17 |
 
 ## Session notes
 
-Add a short entry after each session:
+### Session 1 — 2026-12-17
+
+- **Concepts completed:** YAML purpose; mappings, sequences and nested structures; indentation; scalar data types and quoting; multiline strings (`|` and `>`); comments and document markers; common syntax errors; `yamllint` and PyYAML validation; CI vs Continuous Delivery vs Continuous Deployment; pipeline stages; security gates; health checks; SAST vs DAST.
+- **Hands-on files created/changed:**
+  - `01-yaml-cicd-fundamentals/examples/data-structures.yaml`
+  - `01-yaml-cicd-fundamentals/examples/data-types.yaml`
+  - `01-yaml-cicd-fundamentals/examples/multiline.yaml`
+  - `01-yaml-cicd-fundamentals/examples/comments-documents.yaml`
+- **What I can explain confidently:** YAML data structures, indentation, data types, multiline strings, YAML validation, CI/CD delivery models, pipeline stages, security gates, health checks, and SAST vs DAST.
+- **Topics needing more practice:** Create a concise reference of common YAML mistakes; perform a hands-on DAST exercise using Docker Compose and OWASP ZAP.
+- **Exact next concept:** Session 2 — What GitHub Actions is and where it fits in CI/CD.
+
+Add a short entry after each subsequent session:
 
 - **Session/date:**
 - **Concepts completed:**

@@ -1,0 +1,10 @@
+---
+name: "aniruddha"
+experience: 0
+learning_status: true
+salary: 25000.0
+version: "1.0"
+message: "help: call 911"
+message1: "help #call 911"
+single_quote: 'help\ncall 911'
+double_quote: "help\ncall 911"

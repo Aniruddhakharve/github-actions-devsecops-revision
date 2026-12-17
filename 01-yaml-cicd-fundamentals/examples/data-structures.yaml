@@ -1,0 +1,19 @@
+---
+name: Aniruddha
+role: unemployed
+experience: 0
+learning_devops: true
+devops_tools:
+  - git
+  - docker
+  - kubernetes
+  - github actions
+server:
+  name: dev-server
+  ip: 192.168.23.130
+  port: 22
+database:
+  host: localhost
+  port: 3306
+  username: root
+  password: dummy-password

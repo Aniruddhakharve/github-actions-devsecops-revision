@@ -1,0 +1,14 @@
+---
+startup_script: |
+  #!/bin/bash
+  sudo apt-get update
+  sudo apt-get install apache2 -y
+  sudo systemctl start apache2
+  sudo systemctl enable apache2
+  sudo status 'Apache'
+description: >
+  this above script is used to
+  install apache server
+  plz hit the ip address of the server
+  in the browser to check if
+  apache is running or not

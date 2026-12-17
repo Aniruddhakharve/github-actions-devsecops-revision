@@ -1,0 +1,7 @@
+---
+# application port no
+port: 8080
+name: "Aniruddha"  # this is the name of the user
+role: "devops engineer # linux admin"
+---
+name: "chatur"
